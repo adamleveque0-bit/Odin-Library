@@ -1,0 +1,29 @@
+*{
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+header{
+    height: 20vh;
+    width: 80%;
+    margin: auto;
+}
+
+header form{
+    margin-top: 20px;
+    display: flex;
+}
+
+header button{
+    background-color: coral;
+    padding: 10px 10px 10px 10px;
+}
+header button:hover{
+    background-color: brown;
+}
+
+.bookSection{
+    height: 80vh;
+    width: 100%;background-color: coral;
+}
