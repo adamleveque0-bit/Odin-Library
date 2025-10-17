@@ -26,4 +26,20 @@ header button:hover{
 .bookSection{
     height: 80vh;
     width: 100%;background-color: coral;
+    display:grid;
+    grid-template-columns:  300px 300px 300px 300px;
+    grid-template-rows: 24vw 24vw;
+}
+
+.book{
+    display: flex;
+    height: 20vh;
+    width: 20vw;
+    border: 1px solid black;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.hasread{
+    color: blue;
+
 }
