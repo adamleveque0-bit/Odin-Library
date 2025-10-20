@@ -22,6 +22,12 @@ header button{
 header button:hover{
     background-color: brown;
 }
+label{
+    text-align: center;
+}
+input{
+    margin-right: 20px;
+}
 
 .bookSection{
     height: 80vh;
